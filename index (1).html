@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hammanjoda Sadiq Yero | Automation & Operations Engineer</title>
+<meta name="description" content="Hammanjoda Sadiq Yero: AGV and AMHS automation engineering, supply chain, procurement and operations. Kansas City, MO.">
+<meta property="og:title" content="Hammanjoda Sadiq Yero | Automation & Operations Engineer">
+<meta property="og:description" content="AGV automation, supply chain and procurement experience across Nigeria, Hungary and the US.">
+<meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f7f7f4; --surface:#ffffff; --ink:#16181d; --muted:#5d6470; --line:#e3e3dc;
+  --accent:#0b6b5d; --accent-ink:#ffffff; --chip:#e8f1ee; --shadow:0 1px 2px rgba(0,0,0,.04),0 8px 24px rgba(0,0,0,.05);
+}
+:root[data-theme="dark"]{
+  --bg:#0f1214; --surface:#171b1e; --ink:#eef0f2; --muted:#9aa3ad; --line:#262c31;
+  --accent:#4cc9b0; --accent-ink:#06201a; --chip:#1d2a27; --shadow:none;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1214; --surface:#171b1e; --ink:#eef0f2; --muted:#9aa3ad; --line:#262c31;
+    --accent:#4cc9b0; --accent-ink:#06201a; --chip:#1d2a27; --shadow:none;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.2;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2rem,5vw,3.1rem)}
+h2{font-size:clamp(1.5rem,3vw,2rem)}
+h3{font-size:1.1rem}
+p{margin:0 0 1em}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+.eyebrow{color:var(--accent);font-weight:600;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.6rem}
+.lede{color:var(--muted);max-width:62ch}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.brand{font-weight:700;color:var(--ink)}
+.links{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.links a{color:var(--ink);padding:6px 10px;border-radius:8px;font-size:.95rem}
+.links a:hover{background:var(--chip);text-decoration:none}
+#theme{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:6px 10px;font:inherit;font-size:.9rem;cursor:pointer}
+
+/* hero */
+.hero{padding:72px 0 56px;border-top:0}
+.hero-grid{display:grid;grid-template-columns:1fr 220px;gap:40px;align-items:center}
+.avatar{width:220px;height:220px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#1b3b52);color:#fff;display:grid;place-items:center;font-size:4rem;font-weight:700;box-shadow:var(--shadow)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.tag{background:var(--chip);color:var(--ink);padding:5px 12px;border-radius:999px;font-size:.88rem}
+.meta{color:var(--muted);font-size:.95rem;display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:10px 18px;border-radius:10px;font-weight:600;border:1px solid var(--accent);color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn:hover{text-decoration:none;opacity:.9}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:var(--shadow)}
+.card p{color:var(--muted);margin:0;font-size:.95rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:28px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
+.stat b{display:block;font-size:1.6rem;color:var(--accent)}
+.stat span{color:var(--muted);font-size:.9rem}
+
+/* resume */
+.resume-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+.block{margin-top:36px}
+.block>h3{font-size:1.25rem;padding-bottom:8px;border-bottom:2px solid var(--accent);display:inline-block;margin-bottom:18px}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:14px}
+.item-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.item-top h4{margin:0;font-size:1.05rem}
+.when{color:var(--muted);font-size:.9rem;white-space:nowrap}
+.org{color:var(--accent);font-weight:600;font-size:.95rem;margin:2px 0 10px}
+.item ul{margin:0;padding-left:1.1em}
+.item li{margin-bottom:6px;color:var(--ink)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.skill-row{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.skill-row h4{margin:0 0 8px;font-size:.85rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:var(--chip);padding:3px 10px;border-radius:8px;font-size:.88rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+
+/* about + contact */
+.about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:36px}
+.facts h4{margin:0 0 4px;font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.facts ul{margin:0 0 18px;padding-left:1.1em}
+.contact-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:22px}
+.contact-cards a.card{color:var(--ink);display:block}
+.contact-cards a.card:hover{text-decoration:none;border-color:var(--accent)}
+.contact-cards small{display:block;color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.06em}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:.9rem}
+.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:760px){
+  .hero-grid,.about-grid,.two{grid-template-columns:1fr}
+  .avatar{width:140px;height:140px;font-size:2.6rem;order:-1}
+  .brand{display:none}
+  .links{width:100%;justify-content:space-between}
+  .nav-in{height:auto;padding:8px 0}
+  html{scroll-padding-top:100px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="brand" href="#home">Hammanjoda Sadiq Yero</a>
+    <div class="links">
+      <a href="#home">Home</a>
+      <a href="#resume">Resume</a>
+      <a href="#about">About me</a>
+      <a href="#contact">Contact</a>
+      <button id="theme" type="button" aria-label="Toggle dark mode">Dark</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Automation · Supply Chain · Procurement</p>
+      <h1>Hammanjoda Sadiq Yero</h1>
+      <p class="lede">Engineer and operations professional who installs, optimises and supports automated systems: AGV fleets at Samsung SDI and SK On in Hungary, and government procurement in Nigeria. MSc in Environmental Engineering, BSc in Information Technology.</p>
+      <div class="tags">
+        <span class="tag">AGV &amp; AMHS automation</span>
+        <span class="tag">Supply chain &amp; logistics</span>
+        <span class="tag">Procurement &amp; bids</span>
+        <span class="tag">ERP systems</span>
+        <span class="tag">Cloud &amp; AI tools</span>
+      </div>
+      <div class="meta">
+        <span>Kansas City, MO</span>
+        <span>Nigeria · Hungary · United States</span>
+      </div>
+      <div class="btns">
+        <a class="btn primary" href="#resume">View resume</a>
+        <a class="btn" href="#contact">Contact me</a>
+        <a class="btn" href="Hammanjoda_Sadiq_Yero_CV.pdf">Download CV (PDF)</a>
+      </div>
+    </div>
+    <div class="avatar" aria-hidden="true">HY</div>
+  </div>
+</header>
+
+<section id="bring">
+  <div class="wrap">
+    <p class="eyebrow">What I bring</p>
+    <h2>Technical depth with operational range</h2>
+    <div class="grid">
+      <div class="card"><h3>Automation systems</h3><p>Installed, commissioned and tested AGV systems; integrated them with MES and WMS; AGV traffic control, ACS, MCS and SLAM.</p></div>
+      <div class="card"><h3>Operations &amp; procurement</h3><p>Strategic sourcing, vendor management, bid evaluation, RFX and pricing, with SAP, Infor and IFS ERP.</p></div>
+      <div class="card"><h3>Customer &amp; support</h3><p>Technical support, customer training and complaint resolution, building long-term partnerships.</p></div>
+      <div class="card"><h3>Software, cloud &amp; AI</h3><p>Python, JavaScript, SQL and MySQL; AWS, Git and GitHub Actions; LLM evaluation and prompt engineering.</p></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>3</b><span>countries worked in</span></div>
+      <div class="stat"><b>2</b><span>degrees: MSc + BSc</span></div>
+      <div class="stat"><b>2</b><span>major battery makers supported</span></div>
+      <div class="stat"><b>2</b><span>languages: English, Arabic</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="resume">
+  <div class="wrap">
+    <div class="resume-head">
+      <div>
+        <p class="eyebrow">Resume</p>
+        <h2>Experience, education and skills</h2>
+      </div>
+      <a class="btn" href="Hammanjoda_Sadiq_Yero_CV.pdf">Download CV (PDF)</a>
+    </div>
+
+    <div class="block">
+      <h3>Experience</h3>
+
+      <div class="item">
+        <div class="item-top"><h4>AMHS Engineer</h4><span class="when">Sep 2024 – Oct 2025</span></div>
+        <div class="org">Samsung SDI Hungary · Göd, Pest, Hungary</div>
+        <ul>
+          <li><b>AGV implementation:</b> Spearheaded installation, commissioning and testing of AGV systems, and provided technical support to maximise uptime and build long-term customer partnerships.</li>
+          <li><b>Maintenance and troubleshooting:</b> Oversaw routine maintenance and acted as a key customer contact, resolving issues quickly and collaborating on upsell opportunities.</li>
+          <li><b>System optimisation:</b> Improved AGV performance and operational flow, working cross-functionally to identify upgrades and enhancements that unlocked new revenue.</li>
+          <li><b>Data monitoring:</b> Analysed AGV performance data to drive efficiency and documented success stories.</li>
+          <li><b>Safety and compliance:</b> Ensured AGV operations met safety standards for employees and equipment.</li>
+          <li><b>Team collaboration:</b> Partnered with production, logistics and IT teams to integrate AGVs with MES and WMS.</li>
+          <li><b>Training and vendor management:</b> Led training for customers and factory personnel, and managed vendor relationships for system updates and technology integration.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-top"><h4>Technical Support Engineer</h4><span class="when">Apr 2024 – Aug 2024</span></div>
+        <div class="org">SK On Hungary · Iváncsa, Fejér, Hungary</div>
+        <ul>
+          <li>Provided technical support and troubleshooting for AGV systems, ensuring maximum uptime and operational efficiency.</li>
+          <li>Installed, commissioned and tested AGV systems at customer sites, driving adoption and retention.</li>
+          <li>Led training sessions that gave customers the knowledge and confidence to use AGV solutions.</li>
+          <li>Worked with cross-functional teams to identify upsell and cross-sell opportunities.</li>
+          <li>Documented success stories showing the impact of AGV solutions to support market demand.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-top"><h4>Customer Support Representative</h4><span class="when">Dec 2023 – Feb 2024</span></div>
+        <div class="org">Quickfunds 24/7 (RKF Funding) · Budapest, Hungary</div>
+        <ul>
+          <li>Responded to customer enquiries by phone, email and chat, providing accurate product and loan information.</li>
+          <li>Guided customers through loan applications, documentation and approval procedures.</li>
+          <li>Resolved complaints and kept accurate records of customer interactions and transactions.</li>
+          <li>Collaborated with other teams and kept up to date with company policies and regulatory requirements.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-top"><h4>Product Management Specialist (Trainee)</h4><span class="when">Sep 2023 – Nov 2023</span></div>
+        <div class="org">Symfony Institute · Remote</div>
+        <ul>
+          <li>Identified areas for improvement in existing business processes and helped monitor ongoing projects.</li>
+          <li>Developed and managed a product roadmap, working with cross-functional teams to execute it.</li>
+          <li>Contributed ideas to drive product innovation, keeping up with industry trends, emerging technologies and product management best practice.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-top"><h4>Logistics Assistant</h4><span class="when">Jul 2022 – Sep 2022</span></div>
+        <div class="org">ANY Security Printing Company Plc · Budapest, Hungary</div>
+        <ul>
+          <li>Maintained ERP data and prepared analyses, reports and charts on the product portfolio.</li>
+          <li>Monitored and evaluated market trends using online platforms and databases.</li>
+          <li>Handled operational procurement, including order management and inbound shipment monitoring.</li>
+          <li>Sourced potential suppliers and helped translate tender documents in French and Arabic.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-top"><h4>Material Handler</h4><span class="when">Dec 2021 – Jun 2022</span></div>
+        <div class="org">Thyssenkrupp · Debrecen, Hungary</div>
+        <ul>
+          <li>Located and packed materials for shipping.</li>
+          <li>Operated forklifts, pallet jacks and other machinery to load and unload trucks, ships and docks.</li>
+          <li>Applied inventory control knowledge while managing multiple tasks and deadlines.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-top"><h4>Procurement Officer</h4><span class="when">Jan 2020 – Sep 2021</span></div>
+        <div class="org">Nigerian Bulk Electricity Trading Plc · Abuja, Nigeria</div>
+        <ul>
+          <li><b>Vendor management:</b> Maintained relationships with key vendors, identified new suppliers and alternatives, and analysed market trends.</li>
+          <li><b>Negotiation and contracting:</b> Negotiated pricing, delivery, payment and other contract terms; worked with the legal team on license agreements and conditions for project-related sales and purchases.</li>
+          <li><b>Bid management:</b> Participated in and supervised bid specifications; received, opened, analysed and publicly read financial and technical bids; and evaluated bidders and their offerings.</li>
+          <li><b>Pricing:</b> Led the RFX and pricing process, gathering multi-source information and preparing pricing analyses to deadlines; recommended significant purchases and partnerships.</li>
+          <li><b>Reporting and analysis:</b> Prepared management reports, aligned internal and external reporting with finance, handled the ERP system, and performed ROI analysis and financial modelling.</li>
+          <li><b>Collaboration and data:</b> Worked with sales, engineering, product, legal and finance teams; maintained vendor databases and internal sites.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3>Education</h3>
+      <div class="item">
+        <div class="item-top"><h4>MSc Environmental Engineering</h4><span class="when">Sep 2021 – Jun 2023</span></div>
+        <div class="org">Debrecen University</div>
+      </div>
+      <div class="item">
+        <div class="item-top"><h4>BSc Information Technology</h4><span class="when">Feb 2016 – Jul 2019</span></div>
+        <div class="org">Ecotes Benin University</div>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3>Skills</h3>
+      <div class="skills">
+        <div class="skill-row"><h4>Automation &amp; system control</h4><div class="chips"><span class="chip">AGV traffic control</span><span class="chip">AGV testing</span><span class="chip">ACS</span><span class="chip">MCS</span><span class="chip">System control</span><span class="chip">Navigation systems</span><span class="chip">SLAM</span></div></div>
+        <div class="skill-row"><h4>Logistics &amp; supply chain</h4><div class="chips"><span class="chip">Logistics management</span><span class="chip">Supply chain management</span><span class="chip">Vendor management</span><span class="chip">Inventory planning</span><span class="chip">Demand planning</span><span class="chip">Stock control</span><span class="chip">Order processing</span><span class="chip">Order management</span><span class="chip">Strategic sourcing</span><span class="chip">Supplier management</span><span class="chip">Purchasing</span><span class="chip">Procurement</span><span class="chip">Public procurement</span><span class="chip">Government procurement</span></div></div>
+        <div class="skill-row"><h4>Operations &amp; process improvement</h4><div class="chips"><span class="chip">Operations management</span><span class="chip">Warehouse operations</span><span class="chip">Process improvement</span><span class="chip">Service improvement</span><span class="chip">Bid processes</span><span class="chip">Industry standards</span></div></div>
+        <div class="skill-row"><h4>Project &amp; program management</h4><div class="chips"><span class="chip">Project management</span><span class="chip">Program management</span><span class="chip">Project planning</span><span class="chip">KPIs</span><span class="chip">Planning systems</span></div></div>
+        <div class="skill-row"><h4>ERP &amp; enterprise solutions</h4><div class="chips"><span class="chip">SAP ERP</span><span class="chip">Infor ERP</span><span class="chip">IFS ERP</span></div></div>
+        <div class="skill-row"><h4>Data &amp; analytical</h4><div class="chips"><span class="chip">Data entry</span><span class="chip">Analytical skills</span><span class="chip">Problem solving</span><span class="chip">Critical thinking</span><span class="chip">Attention to detail</span></div></div>
+        <div class="skill-row"><h4>Customer &amp; communication</h4><div class="chips"><span class="chip">CRM</span><span class="chip">Customer requirements</span><span class="chip">Customer-focused service</span><span class="chip">Communication</span><span class="chip">Negotiation</span><span class="chip">Building strong relationships</span></div></div>
+        <div class="skill-row"><h4>Finance &amp; compliance</h4><div class="chips"><span class="chip">Finance</span><span class="chip">Government regulations</span><span class="chip">Commercial contracts</span><span class="chip">New business development</span></div></div>
+        <div class="skill-row"><h4>Programming &amp; databases</h4><div class="chips"><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">SQL</span><span class="chip">MySQL</span><span class="chip">Database optimization</span></div></div>
+        <div class="skill-row"><h4>Cloud &amp; AI</h4><div class="chips"><span class="chip">AWS</span><span class="chip">GitHub Actions</span><span class="chip">Git</span><span class="chip">LLM evaluation</span><span class="chip">Prompt engineering</span><span class="chip">AI model optimization</span></div></div>
+      </div>
+    </div>
+
+    <div class="block two">
+      <div>
+        <h3 style="font-size:1.25rem;padding-bottom:8px;border-bottom:2px solid var(--accent);display:inline-block;margin-bottom:18px">Certifications &amp; membership</h3>
+        <div class="item"><ul>
+          <li>Web Development Certificate, NITDA, Dec 2020</li>
+          <li>Intensive Language Course (French), International Center for Language Resources, Oct 2020</li>
+          <li>Membership Certificate, Nigeria Computer Society, Nov 2016</li>
+        </ul></div>
+      </div>
+      <div>
+        <h3 style="font-size:1.25rem;padding-bottom:8px;border-bottom:2px solid var(--accent);display:inline-block;margin-bottom:18px">Languages</h3>
+        <div class="item"><div class="chips">
+          <span class="chip">English (native or bilingual)</span><span class="chip">Arabic (fluent)</span>
+        </div></div>
+        <h3 style="font-size:1.25rem;padding-bottom:8px;border-bottom:2px solid var(--accent);display:inline-block;margin:10px 0 18px">Conferences</h3>
+        <div class="item"><ul>
+          <li>ONE – Health, Environment, Society Conference, European Food Safety Authority (EFSA), Brussels, June 2022</li>
+        </ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div>
+      <p class="eyebrow">About me</p>
+      <h2>Reliable systems, well supported</h2>
+      <p>I'm a results-driven professional with strong analytical skills who thrives in challenging environments. I'm a self-starter who brings sincerity, punctuality, dedication and quick adaptability to every task.</p>
+      <p>In Hungary I installed, commissioned and optimised AGV systems for Samsung SDI and SK On, integrating them with MES and WMS platforms alongside production, logistics and IT teams. Earlier, in Nigeria, I managed procurement, vendor relationships and public bid evaluations.</p>
+      <p>My collaborative, proactive approach helps me take initiative and deliver tangible results. Let's connect to explore how I can contribute to your organisation.</p>
+    </div>
+    <div class="facts">
+      <h4>Education</h4>
+      <ul><li>MSc Environmental Engineering, Debrecen University (2023)</li><li>BSc Information Technology, Ecotes Benin University (2019)</li></ul>
+      <h4>Focus</h4>
+      <ul><li>AGV and AMHS automation</li><li>Supply chain and procurement</li><li>Operations and process improvement</li></ul>
+      <h4>Languages</h4>
+      <ul><li>English (native or bilingual)</li><li>Arabic (fluent)</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2>Let's talk</h2>
+    <p class="lede">I'm open to conversations about automation, supply chain, procurement and operations roles, and about any of the work described on this page.</p>
+    <div class="contact-cards">
+      <a class="card" href="mailto:deyeros05@yahoo.com"><small>Email</small>deyeros05@yahoo.com</a>
+      <a class="card" href="tel:+19134132833"><small>Phone</small>+1 (913) 413-2833</a>
+      <a class="card" href="Hammanjoda_Sadiq_Yero_CV.pdf"><small>Resume</small>Download PDF</a>
+      <div class="card"><small style="color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.06em">Location</small>Kansas City, MO</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="yr">2026</span> Hammanjoda Sadiq Yero</span>
+    <span><a href="#home">Home</a> · <a href="#resume">Resume</a> · <a href="#about">About</a> · <a href="#contact">Contact</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('theme');
+  function systemDark(){return window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches}
+  var saved=null;
+  try{saved=localStorage.getItem('theme')}catch(e){}
+  var current=saved||(systemDark()?'dark':'light');
+  function apply(t){root.setAttribute('data-theme',t);btn.textContent=t==='dark'?'Light':'Dark'}
+  apply(current);
+  btn.addEventListener('click',function(){
+    current=current==='dark'?'light':'dark';
+    apply(current);
+    try{localStorage.setItem('theme',current)}catch(e){}
+  });
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
